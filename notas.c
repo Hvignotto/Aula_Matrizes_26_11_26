@@ -65,13 +65,13 @@ printf("A soma das Notas É: %.2f\n", soma[1][1]);
 //Média
 
 printf("-----------------------Media-----------------------------\n");
-printf(" A media das Notas é: %.2f\n", media[0][0]);
+printf(" A media das Nota 1 é: %.2f\n", media[0][0]);
 printf("---------------------------------------------------------\n");
-printf(" A media das Notas é: %.2f\n", media[0][1]);
+printf(" A media das Nota 2 é: %.2f\n", media[0][1]);
 printf("---------------------------------------------------------\n");
-printf(" A media das Notas é: %.2f\n", media[1][0]);
+printf(" A media das Nota 3  é: %.2f\n", media[1][0]);
 printf("---------------------------------------------------------\n");
-printf(" A media das Notas é: %.2f\n", media[1][1]);
+printf(" A media das Nota 4 é: %.2f\n", media[1][1]);
 printf("---------------------------------------------------------\n");
 
 
